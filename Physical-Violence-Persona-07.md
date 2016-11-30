@@ -1,1 +1,1 @@
-My friend gets beaten by her parents since 4 years. Last year she lived for some time in a youth center until her parents get her out. She is afraid of her parents and don’t want to live with them anymore.
+My &#x1F53B;friend gets &#x1F534;beaten by her &#x1F535;parents since 4 years. Last year she lived for some time in a youth center until her &#x1F535;parents get her out. She is &#x1F534;afraid of her parents and don’t want to live with them anymore.
