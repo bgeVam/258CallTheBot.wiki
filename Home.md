@@ -3,6 +3,7 @@ Welcome to the 258CallTheBot wiki!
 This is an overview over all available personas:
 
 Legend:
+
 &#x1F535; - acting person
 
 &#x1F534; - indicator for physical violence
