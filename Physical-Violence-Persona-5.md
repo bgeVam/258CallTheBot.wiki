@@ -1,0 +1,1 @@
+I’m from Bosnia and grew up with my aunt and my uncle. 3 years ago I came to Austria and live with my mother. I don’t know what to do, she beats me regularly until I have bruises and I have no time to study because I need to do the household. I don’t want anyone to notice it and I have no one to talk about it.
