@@ -1,1 +1,1 @@
-Since my boyfriend knows I’m pregnant he gets overly aggressive over every tiny bit and threatens me to beat me if I don’t abort my pregnancy. I really love him and don’t want to lose him but I also don’t want to kill my baby.
+Since my &#x1F535;boyfriend knows I’m pregnant he gets overly &#x1F534;aggressive over every tiny bit and &#x1F534;threatens to &#x1F534;beat &#x1F53B;me if I don’t abort my pregnancy. I really love him and don’t want to lose him but I also don’t want to &#x1F534;kill my baby.
