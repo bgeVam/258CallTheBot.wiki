@@ -1,0 +1,1 @@
+Yesterday two friends of mine slept over. Today my mother saw that there were some dishes on a table and screamed with my why I haven’t put them into the dishwasher. Then she hit me. I’m confused why she was so angry, she never was like this before.
