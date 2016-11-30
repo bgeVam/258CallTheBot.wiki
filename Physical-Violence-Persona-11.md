@@ -1,1 +1,1 @@
-Some days ago my father hit me several times, my mother didn’t help me, and she only said that I provoked him. He comes from Romania and it is normal there to hit children. I told him that it is different here, but it is useless.
+Some days ago my &#x1F535;father &#x1F534;hit &#x1F53B;me several times, my &#x1F53D;mother didn’t help me, and she only said that I provoked him. He comes from Romania and it is normal there to &#x1F534;hit children. I told him that it is different here, but it is useless.
