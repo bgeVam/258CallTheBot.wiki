@@ -1,1 +1,1 @@
-My father hurts my mother and me. He apologizes but he repeats it every now and then. My mother is too weak to defend against him, only my grandmother can influence him a bit. What can I do? I love my father but he is a constant threat for us.
+My &#x1F535;father &#x1F534hurts my &#x1F53B;mother and &#x1F53B;me. He apologizes but he repeats it every now and then. My &#x1F53B;mother is too weak to &#x1F534defend against him, only my &#x1F53D;grandmother can influence him a bit. What can I do? I love my father but he is a constant &#x1F534threat for us.
