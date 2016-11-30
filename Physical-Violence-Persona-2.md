@@ -1,0 +1,1 @@
+I don’t know what to do. I had a &#x1F534;quarrel with my &#x1F535;boyfriend, he snapped and &#x1F534;choked me. Later he said he is sorry. I don’t know what to do; I love him and don’t want to lose him, but what should I do when this happens again?
