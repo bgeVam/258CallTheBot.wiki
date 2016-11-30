@@ -27,4 +27,4 @@ Legend:
 * [Persona 15](https://github.com/bgeVam/258CallTheBot/wiki/Physical Violence Persona 15)
 
 **Sexuality:**
-* [Sexuality_Persona2](https://github.com/bgeVam/258CallTheBot/wiki/Persona2)
+* [Persona 01](https://github.com/bgeVam/258CallTheBot/wiki/Sexuality Persona 01)
