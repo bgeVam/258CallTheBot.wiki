@@ -1,0 +1,1 @@
+Every time I do something “wrong” in school, e.g. fighting for fun with others and the teacher tell my mother about it she gets mad and beats me. I tried to talk to her but she doesn’t listen to me. I have no father; the only one I can talk to is my grandfather. What can I do?
