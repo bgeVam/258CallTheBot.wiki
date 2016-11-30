@@ -1,0 +1,1 @@
+When I argue with my boyfriend, he often beats me and sometimes even bites me. After this he shouts and screams and I need to apologize in the way he wants. Am I at fault?
