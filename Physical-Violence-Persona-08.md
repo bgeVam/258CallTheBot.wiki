@@ -1,1 +1,1 @@
-A boy and a girl in school had a quarrel, she almost broke his nose and after it they both said to the teacher I was the culprit. I believe this is because I’m a foreigner. If the teacher tells my parents they beat me.
+A &#x1F53D;boy and a &#x1F53D;girl in school had a &#x1F534;quarrel, she almost &#x1F534;broke his nose and after it they both said to the teacher I was the culprit. I believe this is because I’m a foreigner. If the teacher tells my &#x1F535;parents they &#x1F534;beat &#x1F53B;me.
