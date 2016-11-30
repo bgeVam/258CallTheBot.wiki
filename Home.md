@@ -28,3 +28,5 @@ Legend:
 
 **Sexuality:**
 * [Persona 01](https://github.com/bgeVam/258CallTheBot/wiki/Sexuality Persona 01)
+
+(( source for icons: http://stackoverflow.com/questions/23904274/is-there-a-way-to-get-colored-text-in-github-flavored-markdown/36287428#36287428 ))
