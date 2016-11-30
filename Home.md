@@ -4,8 +4,11 @@ This is an overview over all available personas:
 
 Legend:
 &#x1F535; - acting person
+
 &#x1F534; - indicator for physical violence
+
 &#x1F53D; - possibility for incorrect indication
+
 
 **Physical Violence:**
 * [Persona 1](https://github.com/bgeVam/258CallTheBot/wiki/Physical Violence Persona 01)
