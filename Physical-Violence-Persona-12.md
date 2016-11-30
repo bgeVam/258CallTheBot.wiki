@@ -1,0 +1,1 @@
+My husband, my daughter and I were in the cinema. After the movie we found a girl outside. She looked like she cried a lot, and I asked her what has happened. She said that her father hit her badly, she even has some bruises and she don’t want to go back home.
