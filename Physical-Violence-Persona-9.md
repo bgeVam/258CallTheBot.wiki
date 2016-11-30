@@ -1,0 +1,1 @@
+My mother and my stepfather often argue with each other. When I try to separate them I get beaten by my stepfather. They already broke up for some time but tried again to live together. My mother has a new flat but until we can move in we need to live with my stepfather. I already talked to a teacher but she can’t really help me.
