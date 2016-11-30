@@ -1,0 +1,1 @@
+I get beaten by a group of boys in school and I’m not the only one. They threat us if we tell anyone about it.
