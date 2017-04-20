@@ -10,7 +10,7 @@ Legend:
 * &#x1F53D; - wrong actor
 
 **Physical Violence:**
-* [Persona 1](https://github.com/bgeVam/258CallTheBot/wiki/Physical Violence Persona 01)
+* [Persona 1]("https://github.com/bgeVam/258CallTheBot/wiki/Physical Violence Persona 01")
 * [Persona 2](https://github.com/bgeVam/258CallTheBot/wiki/Physical Violence Persona 02)
 * [Persona 3](https://github.com/bgeVam/258CallTheBot/wiki/Physical Violence Persona 03)
 * [Persona 4](https://github.com/bgeVam/258CallTheBot/wiki/Physical Violence Persona 04)
